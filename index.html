@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>BISON — OKR Intelligence</title>
+  <style>
+:root{font-family:"Space Grotesk",Tahoma,Arial,sans-serif;color:#f1f5f9;background:#0f1419;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:wait}.bison-loading{min-height:100vh;display:grid;place-content:center;gap:12px;padding:24px}.bison-login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}.bison-brand{background:#154734;padding:clamp(28px,6vw,88px);display:flex;flex-direction:column;justify-content:center}.brand-word{font-size:clamp(34px,5vw,68px);font-weight:900;letter-spacing:7px}.bison-brand small,.bison-side small{letter-spacing:2px;font-size:10px}.brand-line{width:64px;height:5px;background:#dc6b2f;margin:30px 0}.bison-brand h1{font-size:clamp(40px,5vw,72px);line-height:1.04;margin:0}.bison-brand p{color:#67c08b}.bison-signin{display:grid;place-items:center;padding:32px}.bison-signin form{width:min(100%,400px)}.bison-signin h2{font-size:38px;margin:12px 0}.bison-signin p{color:#aab8b3}.bison-signin label{display:block;margin:22px 0 8px}.bison-field,.bison-search{display:flex;align-items:center;gap:10px;background:#19232c;border:1px solid #40534e;border-radius:8px;padding:12px;color:#67c08b}.bison-field input,.bison-search input{border:0;outline:0;background:transparent;color:#fff;min-width:0;width:100%}.bison-field button{border:0;background:transparent;color:#aab8b3}.bison-primary,.bison-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:11px 16px;font-weight:650}.bison-primary{background:#dc6b2f;color:#0f1419;border:0}.bison-signin .bison-primary{width:100%;margin-top:24px}.bison-secondary{border:1px solid #40534e;background:#19232c;color:#f1f5f9}.bison-primary:hover{background:#67c08b}.bison-secondary:hover{border-color:#67c08b}.bison-error{color:#ffb4a1!important}.bison-eyebrow{font-size:11px;letter-spacing:2.5px;color:#67c08b;font-weight:700}.bison-app{display:flex;min-height:100vh;background:#0f1419}.bison-side{background:#154734;width:215px;flex-shrink:0;display:flex;flex-direction:column;padding:24px 16px;position:sticky;top:0;height:100vh}.bison-side .brand-word{font-size:30px;letter-spacing:4px}.bison-side button{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:transparent;color:#e2eee7;border-radius:8px;padding:13px;font-size:14px}.bison-side button:hover,.bison-side .side-active{background:#67c08b;color:#154734}.side-label{color:#a8dbb8;font-size:10px;letter-spacing:2px;margin:30px 10px 10px}.side-logout{margin-top:auto}.bison-main{flex:1;min-width:0;padding:32px;max-width:1800px;margin:auto}.bison-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:24px}.bison-head h1{font-size:clamp(25px,3vw,40px);margin:8px 0}.bison-head p{color:#aab8b3;margin:0}.bison-panel{background:#19232c;border:1px solid #2e403e;border-radius:12px;padding:20px;margin-bottom:16px;min-width:0}.filter-grid,.editor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.bison-filter{min-width:0;display:flex;flex-direction:column;gap:7px;color:#c3d3cc;font-size:13px;margin:0}.bison-filter select,.bison-filter input,.bison-filter textarea{width:100%;min-width:0;border:1px solid #40534e;border-radius:7px;background:#101b21;color:#f1f5f9;padding:11px;outline:none}.bison-filter input:focus,.bison-filter select:focus,.bison-filter textarea:focus{border-color:#67c08b}.bison-search input{padding:0;border:0;background:transparent}.bison-search{padding:10px}.wide{grid-column:1/-1}.bison-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat svg{color:#67c08b}.stat p{color:#aab8b3;margin:10px 0}.stat strong{font-size:34px;display:block;margin-bottom:7px}.stat small,.panel-title span,.bison-foot{color:#aab8b3;font-size:12px}.bison-charts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bison-panel h3{margin:0 0 16px;font-size:16px}.bison-empty{height:220px;display:grid;place-items:center;color:#aab8b3}.panel-title{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}.bison-table-wrap{overflow:auto}.bison-table{border-collapse:collapse;width:100%;min-width:1200px;font-size:13px;line-height:1.6}.bison-table td,.bison-table th{padding:12px 10px;border-bottom:1px solid #34434a;text-align:start;vertical-align:top}.bison-table th{color:#a8dbb8;white-space:nowrap}.bison-table td{color:#e2e8e7}.bison-table td:nth-child(3),.bison-table td:nth-child(4){min-width:220px}.bison-table small{display:block;color:#aab8b3}.bison-table .kr-id{color:#67c08b;font-weight:700}.bison-table tr:hover{background:#243531}.details h2{font-size:20px}.details dl{display:grid;grid-template-columns:1fr 1fr;gap:16px}.details dt{color:#aab8b3;font-size:12px}.details dd{margin:6px 0;line-height:1.6}.details .bison-filter{max-width:400px}.editor-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.editor-actions{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}.save-notice{color:#67c08b}.bison-foot{text-align:left;margin:12px 0}.bison-filter textarea{min-height:70px;resize:vertical}@media(max-width:1000px){.bison-side{width:170px}.bison-main{padding:18px}.filter-grid,.bison-stats,.editor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bison-charts{grid-template-columns:1fr}}@media(max-width:650px){.bison-login{grid-template-columns:1fr}.bison-brand{padding:30px}.bison-app{display:block}.bison-side{position:static;height:auto;width:100%;flex-direction:row;flex-wrap:wrap;gap:4px}.bison-side .brand-word{width:100%}.bison-side small,.side-label{display:none}.bison-side button{padding:9px}.side-logout{margin:0}.bison-main{padding:12px}.bison-head{align-items:flex-start;flex-direction:column}.details dl{grid-template-columns:1fr}.editor-grid{grid-template-columns:1fr}}
+[hidden]{display:none!important}.demo-info{border-top:1px solid #34434a;padding-top:20px;display:grid;gap:8px;color:#aab8b3;font-size:14px}.demo-info code{color:#67c08b;font-size:14px}.demo-info small{line-height:1.55}.demo-info strong{color:#f1f5f9}.bison-signin .bison-error{min-height:20px}.bison-signin input::placeholder{color:#879b95}.bison-field button:focus-visible,.bison-primary:focus-visible,.bison-secondary:focus-visible{outline:2px solid #67c08b;outline-offset:3px}
+
+</style>
+</head>
+<body>
+  <main class="bison-login" id="login">
+    <section class="bison-brand">
+      <div class="brand-word">BISON</div>
+      <small>FINANCIAL SOLUTIONS</small>
+      <div class="brand-line"></div>
+      <h1>Strategy.<br>Performance.<br>Growth.</h1>
+      <p>OKR &amp; KPI Management Platform</p>
+    </section>
+    <section class="bison-signin">
+      <form id="form">
+        <div class="bison-eyebrow">BISON INTELLIGENCE</div>
+        <h2>Welcome back.</h2>
+        <p>Sign in to your performance dashboard.</p>
+        <label for="username">Username</label>
+        <div class="bison-field"><input id="username" name="username" required autocomplete="off" placeholder="Enter username"></div>
+        <label for="password">Password</label>
+        <div class="bison-field"><input id="password" name="password" required autocomplete="off" type="password" placeholder="Enter password"><button id="toggle" type="button" aria-label="Show password">Show</button></div>
+        <button class="bison-primary" type="submit">Sign in</button>
+        <p role="alert" class="bison-error" id="message"></p>
+        <div class="demo-info"><strong>Demo credentials</strong><span>Username: <code>bison</code> · Password: <code>demo123</code></span><small>Visual preview only. No real company data or secure authentication.</small></div>
+      </form>
+    </section>
+  </main>
+  <main id="dashboard" hidden class="bison-main">
+    <header class="bison-head"><div><div class="bison-eyebrow">BISON INTELLIGENCE · DEMO</div><h1>Performance overview</h1><p>You're signed in to the visual prototype.</p></div><button id="logout" class="bison-secondary">Sign out</button></header>
+    <div class="bison-stats">
+      <section class="bison-panel stat"><p>Objectives</p><strong>—</strong><small>Preview only</small></section>
+      <section class="bison-panel stat"><p>Key Results</p><strong>—</strong><small>Preview only</small></section>
+      <section class="bison-panel stat"><p>Overall progress</p><strong>—</strong><small>Preview only</small></section>
+      <section class="bison-panel stat"><p>Derived KPIs</p><strong>—</strong><small>Preview only</small></section>
+    </div>
+    <section class="bison-panel"><h3>OKR Performance Tracker</h3><div class="bison-empty">No company data included in this demo.</div></section>
+  </main>
+  <script>
+const form = document.getElementById("form");
+const login = document.getElementById("login");
+const dashboard = document.getElementById("dashboard");
+const username = document.getElementById("username");
+const password = document.getElementById("password");
+const message = document.getElementById("message");
+const toggle = document.getElementById("toggle");
+toggle.addEventListener("click", () => {
+  const show = password.type === "password";
+  password.type = show ? "text" : "password";
+  toggle.textContent = show ? "Hide" : "Show";
+  toggle.setAttribute("aria-label", show ? "Hide password" : "Show password");
+});
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (username.value.trim() === "bison" && password.value === "demo123") {
+    password.value = "";
+    message.textContent = "";
+    login.hidden = true;
+    dashboard.hidden = false;
+    document.getElementById("logout").focus();
+  } else {
+    message.textContent = "Incorrect demo username or password.";
+  }
+});
+document.getElementById("logout").addEventListener("click", () => {
+  dashboard.hidden = true;
+  login.hidden = false;
+  form.reset();
+  password.type = "password";
+  toggle.textContent = "Show";
+  toggle.setAttribute("aria-label", "Show password");
+  username.focus();
+});
+
+</script>
+</body>
+</html>
